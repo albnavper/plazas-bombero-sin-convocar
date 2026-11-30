@@ -1,10 +1,10 @@
 {
  "fuente": "https://ojodefuego.com/lo-que-viene",
- "actualizado_en_la_web": "2026-11-20",
- "generado": "2026-11-23",
+ "actualizado_en_la_web": "2026-11-30",
+ "generado": "2026-11-30",
  "licencia": "CC BY 4.0 · Ojo de Fuego (ojodefuego.com)",
- "plazas": 684,
- "ofertas": 37,
+ "plazas": 670,
+ "ofertas": 34,
  "filas": [
   {
    "comunidad": "Comunidad de Madrid",
@@ -41,6 +41,17 @@
   },
   {
    "comunidad": "Andalucía",
+   "lugar": "Córdoba · Ayuntamiento",
+   "organismo": "Ayuntamiento de Córdoba (Servicio de Extinción de Incendios)",
+   "categoria": "Bombero/a Conductor/a",
+   "oep_anio": 2024,
+   "plazas_sin_convocar": 40,
+   "debe_convocarse_antes": "2028-01-21",
+   "boletin": "BOP Córdoba nº 13, BOP-A-2025-88",
+   "boletin_url": "https://bop.dipucordoba.es/visor-pdf/21-01-2025/BOP-A-2025-88.pdf"
+  },
+  {
+   "comunidad": "Andalucía",
    "lugar": "Málaga · Ayuntamiento",
    "organismo": "Ayuntamiento de Málaga (Servicio de Extinción de Incendios)",
    "categoria": "Bombero/a",
@@ -49,17 +60,6 @@
    "debe_convocarse_antes": "2028-09-26",
    "boletin": "Comunicado de la Junta de Gobierno Local de 26-09-2025",
    "boletin_url": "https://www.malaga.eu/visorcontenido/ANUDocumentDisplayer/178220/COMUNICADO.PDF"
-  },
-  {
-   "comunidad": "Andalucía",
-   "lugar": "Córdoba · Ayuntamiento",
-   "organismo": "Ayuntamiento de Córdoba (Servicio de Extinción de Incendios)",
-   "categoria": "Bombero/a Conductor/a",
-   "oep_anio": 2024,
-   "plazas_sin_convocar": 23,
-   "debe_convocarse_antes": "2028-01-21",
-   "boletin": "BOP Córdoba nº 13, BOP-A-2025-88",
-   "boletin_url": "https://bop.dipucordoba.es/visor-pdf/21-01-2025/BOP-A-2025-88.pdf"
   },
   {
    "comunidad": "Andalucía",
@@ -170,17 +170,6 @@
    "debe_convocarse_antes": "2028-07-22",
    "boletin": "DOGV nº 10156 de 22-07-2025 (CVE DOGV-C-2025-25461)",
    "boletin_url": "https://dogv.gva.es/datos/2025/07/22/pdf/2025_25461_es.pdf"
-  },
-  {
-   "comunidad": "Castilla y León",
-   "lugar": "Palencia · Diputación",
-   "organismo": "Servicio de Prevención, Extinción de Incendios y Salvamento de la Diputación de Palencia (red de Parques Comarcales de Bomberos)",
-   "categoria": "Bombero (C1)",
-   "oep_anio": 2025,
-   "plazas_sin_convocar": 13,
-   "debe_convocarse_antes": "2028-10-31",
-   "boletin": "20251031-O131-p19",
-   "boletin_url": "https://www.diputaciondepalencia.es/system/files/bop/2025/20251031-bop-131-Ordinario.pdf"
   },
   {
    "comunidad": "Castilla y León",
@@ -304,39 +293,6 @@
    "boletin_url": "https://www.borm.es/services/anuncio/ano/2025/numero/6454/pdf"
   },
   {
-   "comunidad": "Castilla-La Mancha",
-   "lugar": "Toledo · Consorcio",
-   "organismo": "Consorcio Provincial de Prevención y Extinción de Incendios de Toledo (CPEIS)",
-   "categoria": "Bombero-Conductor",
-   "oep_anio": 2026,
-   "plazas_sin_convocar": 17,
-   "debe_convocarse_antes": "2029-03-13",
-   "boletin": "BOP Toledo nº 49, inserción 1131/2026",
-   "boletin_url": "https://bop.diputoledo.es/webEbop/DocGet?id=26031097;0&insert_number=1131&insert_year=2026"
-  },
-  {
-   "comunidad": "Castilla-La Mancha",
-   "lugar": "Albacete · Ayuntamiento",
-   "organismo": "Servicio Contra Incendios y Salvamento de Albacete (SCIAB)",
-   "categoria": "Bombero/a Especialista",
-   "oep_anio": 2026,
-   "plazas_sin_convocar": 3,
-   "debe_convocarse_antes": "2029-06-24",
-   "boletin": "NID 2026/4260",
-   "boletin_url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/06/24/pdf/2026_4260.pdf&tipo=rutaDocm"
-  },
-  {
-   "comunidad": "Castilla-La Mancha",
-   "lugar": "Toledo · Ayuntamiento",
-   "organismo": "Servicio de Prevención, Extinción de Incendios y Salvamento (SPEIS) de Toledo",
-   "categoria": "Bombero-Conductor (C2)",
-   "oep_anio": 2026,
-   "plazas_sin_convocar": 1,
-   "debe_convocarse_antes": "2029-05-14",
-   "boletin": "26052149",
-   "boletin_url": "https://bop.diputoledo.es/webEbop/DocGet?id=26052149;0&insert_number=2173&insert_year=2026"
-  },
-  {
    "comunidad": "Aragón",
    "lugar": "Zaragoza · Diputación",
    "organismo": "Diputación Provincial de Zaragoza (Servicio Provincial de Extinción de Incendios)",
@@ -401,6 +357,17 @@
    "debe_convocarse_antes": "2028-12-19",
    "boletin": "BOPA-2025-10303",
    "boletin_url": "https://miprincipado.asturias.es/bopa/2025/12/19/2025-10303.pdf"
+  },
+  {
+   "comunidad": "Castilla-La Mancha",
+   "lugar": "Albacete · Ayuntamiento",
+   "organismo": "Servicio Contra Incendios y Salvamento de Albacete (SCIAB)",
+   "categoria": "Bombero/a Especialista",
+   "oep_anio": 2026,
+   "plazas_sin_convocar": 3,
+   "debe_convocarse_antes": "2029-06-24",
+   "boletin": "NID 2026/4260",
+   "boletin_url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/06/24/pdf/2026_4260.pdf&tipo=rutaDocm"
   },
   {
    "comunidad": "Cantabria",
