@@ -1,10 +1,10 @@
 {
  "fuente": "https://ojodefuego.com/lo-que-viene",
- "actualizado_en_la_web": "2026-12-07",
- "generado": "2026-12-07",
+ "actualizado_en_la_web": "2026-12-14",
+ "generado": "2026-12-15",
  "licencia": "CC BY 4.0 · Ojo de Fuego (ojodefuego.com)",
- "plazas": 670,
- "ofertas": 34,
+ "plazas": 667,
+ "ofertas": 33,
  "filas": [
   {
    "comunidad": "Comunidad de Madrid",
@@ -326,28 +326,6 @@
    "boletin_url": "https://www.xunta.gal/dog/Publicados/2025/20250219/AnuncioL257-290125-0001_gl.pdf"
   },
   {
-   "comunidad": "Extremadura",
-   "lugar": "Badajoz · Ayuntamiento",
-   "organismo": "Servicio de Bomberos de Badajoz",
-   "categoria": "Bombero (C2)",
-   "oep_anio": 2025,
-   "plazas_sin_convocar": 3,
-   "debe_convocarse_antes": "2028-07-16",
-   "boletin": "2025-3058",
-   "boletin_url": "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2025-07-16000000_3058.pdf"
-  },
-  {
-   "comunidad": "Extremadura",
-   "lugar": "Cáceres · Diputación",
-   "organismo": "Servicio de Prevención y Extinción de Incendios (SEPEI) de la Diputación de Cáceres",
-   "categoria": "Conductor-Bombero (C1)",
-   "oep_anio": 2026,
-   "plazas_sin_convocar": 3,
-   "debe_convocarse_antes": "2029-03-26",
-   "boletin": "2026080451",
-   "boletin_url": "https://doe.juntaex.es/pdfs/doe/2026/590o/26080451.pdf"
-  },
-  {
    "comunidad": "Principado de Asturias",
    "lugar": "Gijón · Ayuntamiento",
    "organismo": "Servicio de Prevención, Extinción de Incendios y Salvamentos de Gijón (Bomberos de Gijón)",
@@ -368,6 +346,17 @@
    "debe_convocarse_antes": "2029-06-24",
    "boletin": "NID 2026/4260",
    "boletin_url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2026/06/24/pdf/2026_4260.pdf&tipo=rutaDocm"
+  },
+  {
+   "comunidad": "Extremadura",
+   "lugar": "Badajoz · Ayuntamiento",
+   "organismo": "Servicio de Bomberos de Badajoz",
+   "categoria": "Bombero (C2)",
+   "oep_anio": 2025,
+   "plazas_sin_convocar": 3,
+   "debe_convocarse_antes": "2028-07-16",
+   "boletin": "2025-3058",
+   "boletin_url": "https://www.dip-badajoz.es/ficheros/bop/bopedictos/2025-07-16000000_3058.pdf"
   },
   {
    "comunidad": "Cantabria",
